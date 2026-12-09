@@ -1,0 +1,457 @@
+{
+  "level": "L2a",
+  "sourceHash": "ff1f065064c908ef",
+  "generatedAt": "2026-12-09T10:28:04.009Z",
+  "ownership": {
+    "tokenValue": "figma",
+    "tokenName": "figma",
+    "semanticMapping": "human",
+    "componentApi": "code",
+    "variantMatrix": "figma",
+    "description": "human",
+    "usageGuide": "human"
+  },
+  "notes": [
+    "semantic 계층이 없어 primitive 18개에서 역할 13개를 추론함.",
+    "채우지 못한 역할: primary-hover, primary-active, warning — 원본에 해당 색이 없다.",
+    "layout 계층에서 빠진 19개를 기본 세트로 보충함."
+  ],
+  "review": [
+    {
+      "name": "overlay",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "sm",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "full",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "thick",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "sm",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "md",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "lg",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "fast",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "normal",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "standard",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "sans",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "body-2",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "body-1",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "title",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "regular",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "medium",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "bold",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "tight",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    {
+      "name": "normal",
+      "layer": "layout",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    }
+  ],
+  "tokens": {
+    "COLOR:neutral-0": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-100": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-300": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-400": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-500": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-600": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-700": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-800": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:neutral-900": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:brand-coral-400": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:brand-coral-500": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:brand-rose-100": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:brand-rose-600": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:red-50": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:red-700": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:green-600": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:blue-600": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "ds.config.json tiers.primitive 에 선언된 컬렉션/패턴"
+    },
+    "COLOR:bg": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:surface": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:text": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:text-secondary": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:text-disabled": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정 (inferred var(--color-neutral-600) 대신)"
+    },
+    "COLOR:border": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:border-strong": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:surface-raised": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정 (inferred var(--color-neutral-0) 대신)"
+    },
+    "COLOR:primary": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:on-primary": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정 (inferred var(--color-neutral-900) 대신)"
+    },
+    "COLOR:danger": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:success": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "COLOR:info": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정(Figma·추론과 같음)"
+    },
+    "RADIUS:md": {
+      "source": "inferred",
+      "confidence": 0.75,
+      "reason": "색이 아닌 카테고리는 layout 계층"
+    },
+    "RADIUS:lg": {
+      "source": "inferred",
+      "confidence": 0.75,
+      "reason": "색이 아닌 카테고리는 layout 계층"
+    },
+    "SPACING_UNIT:base": {
+      "source": "inferred",
+      "confidence": 0.75,
+      "reason": "색이 아닌 카테고리는 layout 계층"
+    },
+    "BORDER_WIDTH:thin": {
+      "source": "inferred",
+      "confidence": 0.6,
+      "reason": "색이 아닌 카테고리는 layout 계층"
+    },
+    "COLOR:overlay": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "RADIUS:sm": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "RADIUS:full": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "BORDER_WIDTH:thick": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "SHADOW:sm": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "SHADOW:md": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "SHADOW:lg": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "DURATION:fast": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "DURATION:normal": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "EASING:standard": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_FAMILY:sans": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_SIZE:body-2": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_SIZE:body-1": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_SIZE:title": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_WEIGHT:regular": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_WEIGHT:medium": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "FONT_WEIGHT:bold": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "LINE_HEIGHT:tight": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "LINE_HEIGHT:normal": {
+      "source": "synthesized",
+      "confidence": 0.3,
+      "reason": "기본 layout 세트에서 보충함"
+    },
+    "COLOR:primary-hover": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:primary-active": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:secondary": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:secondary-hover": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:on-secondary": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:surface-hover": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:disabled-bg": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:brand-subtle": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:danger-subtle": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:warning": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    }
+  }
+}

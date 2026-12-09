@@ -1,0 +1,79 @@
+/**
+ * 생성 파일 — 직접 고치지 마세요. `pnpm ds:tokens` 로 다시 만듭니다.
+ * L2a — primitive 까지 선언, semantic 을 추론
+ * Figma: Airbnb-Redesign-A2 / source ff1f065064c908ef
+ */
+@import "tailwindcss";
+
+@theme {
+  /* ── Primitive — hexcode 에 이름을 붙인 층. 화면에서 직접 쓰지 않는다. ── */
+  --color-blue-600: #004CC4;
+  --color-brand-coral-400: #F6475F;
+  --color-brand-coral-500: #FF385C;
+  --color-brand-rose-100: #F6D7DF;
+  --color-brand-rose-600: #D03660;
+  --color-green-600: #008A05;
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-100: #F7F7F7;
+  --color-neutral-200: #EBEBEB;
+  --color-neutral-300: #DDDDDD;
+  --color-neutral-400: #D3D3D3;
+  --color-neutral-500: #C2C2C2;
+  --color-neutral-600: #B0B0B0;
+  --color-neutral-700: #717171;
+  --color-neutral-800: #5E5E5E;
+  --color-neutral-900: #222222;
+  --color-red-50: #FEF8F6;
+  --color-red-700: #C13515;
+
+  /* ── Semantic — 역할. 컴포넌트는 이 층만 참조한다. ── */
+  --color-bg: var(--color-neutral-0);  /* human 1.00 */
+  --color-border: var(--color-neutral-300);  /* human 1.00 */
+  --color-border-strong: var(--color-neutral-600);  /* human 1.00 */
+  --color-brand-subtle: var(--color-brand-rose-100);  /* human 1.00 */
+  --color-danger: var(--color-red-700);  /* human 1.00 */
+  --color-danger-subtle: var(--color-red-50);  /* human 1.00 */
+  --color-disabled-bg: var(--color-neutral-200);  /* human 1.00 */
+  --color-info: var(--color-blue-600);  /* human 1.00 */
+  --color-on-primary: var(--color-neutral-0);  /* human 1.00 */
+  --color-on-secondary: var(--color-neutral-0);  /* human 1.00 */
+  --color-primary: var(--color-brand-coral-500);  /* human 1.00 */
+  --color-primary-active: var(--color-brand-rose-600);  /* human 1.00 */
+  --color-primary-hover: var(--color-brand-coral-400);  /* human 1.00 */
+  --color-secondary: var(--color-neutral-900);  /* human 1.00 */
+  --color-secondary-hover: var(--color-neutral-800);  /* human 1.00 */
+  --color-success: var(--color-green-600);  /* human 1.00 */
+  --color-surface: var(--color-neutral-0);  /* human 1.00 */
+  --color-surface-hover: var(--color-neutral-100);  /* human 1.00 */
+  --color-surface-raised: var(--color-neutral-100);  /* human 1.00 */
+  --color-text: var(--color-neutral-900);  /* human 1.00 */
+  --color-text-disabled: var(--color-neutral-500);  /* human 1.00 */
+  --color-text-secondary: var(--color-neutral-700);  /* human 1.00 */
+  --color-warning: var(--color-brand-rose-600);  /* human 1.00 */
+
+  /* ── Layout — 간격·모서리·그림자·모션. ── */
+  --border-width-thick: 2px;  /* synthesized 0.30 */
+  --border-width-thin: 1px;  /* inferred 0.60 */
+  --color-overlay: rgb(0 0 0 / 45%);  /* synthesized 0.30 */
+  --duration-fast: 150ms;  /* synthesized 0.30 */
+  --duration-normal: 250ms;  /* synthesized 0.30 */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);  /* synthesized 0.30 */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;  /* synthesized 0.30 */
+  --text-body-1: 16px;  /* synthesized 0.30 */
+  --text-body-2: 14px;  /* synthesized 0.30 */
+  --text-title: 20px;  /* synthesized 0.30 */
+  --font-weight-bold: 700;  /* synthesized 0.30 */
+  --font-weight-medium: 500;  /* synthesized 0.30 */
+  --font-weight-regular: 400;  /* synthesized 0.30 */
+  --leading-normal: 1.5;  /* synthesized 0.30 */
+  --leading-tight: 1.25;  /* synthesized 0.30 */
+  --radius-full: 9999px;  /* synthesized 0.30 */
+  --radius-lg: 12px;  /* inferred 0.75 */
+  --radius-md: 8px;  /* inferred 0.75 */
+  --radius-sm: 4px;  /* synthesized 0.30 */
+  --shadow-lg: 0 12px 32px rgba(0,0,0,.12);  /* synthesized 0.30 */
+  --shadow-md: 0 4px 12px rgba(0,0,0,.08);  /* synthesized 0.30 */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.06);  /* synthesized 0.30 */
+  --spacing: 4px;  /* inferred 0.75 */
+
+}
