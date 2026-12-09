@@ -1,11 +1,46 @@
 {
+  "Badge": {
+    "description": "A compact status indicator for labels, counts, and confirmation pills.",
+    "source": "human",
+    "confidence": 1
+  },
   "Button": {
     "description": "A button that runs the main action. Use only one Primary button per screen.",
     "source": "figma",
     "confidence": 1
   },
+  "Callout": {
+    "description": "A highlighted or subtle notice card for rare-find alerts, shuttle info, and cancellation policies.",
+    "source": "figma",
+    "confidence": 1
+  },
   "Card": {
     "description": "A surface that groups related content.",
+    "source": "figma",
+    "confidence": 1
+  },
+  "Chip": {
+    "description": "A selectable filter or amenity pill supporting default, selected, and disabled states.",
+    "source": "figma",
+    "confidence": 1
+  },
+  "Navbar": {
+    "description": "Top Airbnb navigation header (with optional mini search) and expanded Hero search pill.",
+    "source": "figma",
+    "confidence": 1
+  },
+  "ReservationCard": {
+    "description": "Sticky price-breakdown booking widget and reservation confirmation summary card.",
+    "source": "figma",
+    "confidence": 1
+  },
+  "ReviewCard": {
+    "description": "Guest review card and 6-category horizontal rating breakdown scale.",
+    "source": "figma",
+    "confidence": 1
+  },
+  "StayCard": {
+    "description": "Accommodation listing card with favorite heart toggle and bedroom arrangement card.",
     "source": "figma",
     "confidence": 1
   }
