@@ -1,9 +1,9 @@
-<!-- @ds-generated 4ff439e862906788 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 79cf44ce14b6ac5f — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 6770fa7c85539318427127d0c7e606da62a17b704014306441e9ee2f443c4080; Tokens: fffe3771cc95fd1781fecd676ae28c48a7ba9d1e962b445546d7b203f2bfffea
+Schema: 1; Inventory: 9fbc00a8f6739f8aeed95caa030ae653de664a98c049c8f48b0a466934d843aa; Tokens: fffe3771cc95fd1781fecd676ae28c48a7ba9d1e962b445546d7b203f2bfffea
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -52,7 +52,7 @@ Depends on: `pnpm-lock.yaml`
 
 ## Badge
 
-Role: (no role written)
+Role: A compact status indicator for labels, counts, and confirmation pills.
 Import: `import { Badge } from "@/components/Badge"`
 Source: `src/components/Badge/index.ts`
 Status: starter; API: supported; Page use: full public API; Auto checks: not_run
@@ -143,7 +143,7 @@ Depends on: `pnpm-lock.yaml`
 
 ## Callout
 
-Role: (no role written)
+Role: A highlighted or subtle notice card for rare-find alerts, shuttle info, and cancellation policies.
 Import: `import { Callout } from "@/components/Callout"`
 Source: `src/components/Callout/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
@@ -218,7 +218,7 @@ Depends on: `pnpm-lock.yaml`, `src/lib/refs.ts`
 
 ## Chip
 
-Role: (no role written)
+Role: A selectable filter or amenity pill supporting default, selected, and disabled states.
 Import: `import { Chip } from "@/components/Chip"`
 Source: `src/components/Chip/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
@@ -776,7 +776,7 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Navbar
 
-Role: (no role written)
+Role: Top Airbnb navigation header (with optional mini search) and expanded Hero search pill.
 Import: `import { Navbar } from "@/components/Navbar"`
 Source: `src/components/Navbar/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
@@ -1120,7 +1120,7 @@ Depends on: `pnpm-lock.yaml`
 
 ## ReservationCard
 
-Role: (no role written)
+Role: Sticky price-breakdown booking widget and reservation confirmation summary card.
 Import: `import { ReservationCard } from "@/components/ReservationCard"`
 Source: `src/components/ReservationCard/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
@@ -1159,7 +1159,7 @@ Depends on: `pnpm-lock.yaml`, `src/components/Button/Button.css`, `src/component
 
 ## ReviewCard
 
-Role: (no role written)
+Role: Guest review card and 6-category horizontal rating breakdown scale.
 Import: `import { ReviewCard } from "@/components/ReviewCard"`
 Source: `src/components/ReviewCard/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
@@ -1330,7 +1330,7 @@ Depends on: `pnpm-lock.yaml`
 
 ## StayCard
 
-Role: (no role written)
+Role: Accommodation listing card with favorite heart toggle and bedroom arrangement card.
 Import: `import { StayCard } from "@/components/StayCard"`
 Source: `src/components/StayCard/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
