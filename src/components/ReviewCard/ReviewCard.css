@@ -1,0 +1,101 @@
+/* Airbnb Reviews & Review Scale — semantic & layout tokens only. */
+.ds-review-scale {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(var(--spacing) * 3) calc(var(--spacing) * 12);
+  font-family: var(--font-sans);
+}
+
+.ds-review-scale__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+}
+
+.ds-review-scale__label {
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+}
+
+.ds-review-scale__bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-review-scale__track {
+  width: calc(var(--spacing) * 32);
+  height: calc(var(--spacing) * 1);
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.ds-review-scale__fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--color-text);
+}
+
+.ds-review-scale__score {
+  min-width: calc(var(--spacing) * 6);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  text-align: right;
+}
+
+.ds-review-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  font-family: var(--font-sans);
+}
+
+.ds-review-card__header {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-review-card__avatar {
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-raised);
+  border: var(--border-width-thin) solid var(--color-border);
+  color: var(--color-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  flex-shrink: 0;
+}
+
+.ds-review-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}
+
+.ds-review-card__author {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.ds-review-card__date {
+  margin: 0;
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-review-card__body {
+  margin: 0;
+  font-size: var(--text-body-2);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+}

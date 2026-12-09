@@ -1,0 +1,47 @@
+/* Airbnb Callout — semantic & layout tokens only. */
+.ds-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+  padding: calc(var(--spacing) * 4.5) calc(var(--spacing) * 5);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+}
+
+.ds-callout--highlight {
+  background: var(--color-surface);
+}
+
+.ds-callout--subtle {
+  background: var(--color-surface-raised);
+}
+
+.ds-callout__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-callout__title {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+}
+
+.ds-callout__description {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+.ds-callout__icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  color: var(--color-primary);
+}

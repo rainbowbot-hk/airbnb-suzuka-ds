@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=67-1332"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "fullWidth": true,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Tertiary, FullWidth, Disabled; appearance:true, pointer:true, keyboard:true, disabled:true; y",
+      "reviewedAt": "2026-12-09T09:58:31.833Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Tertiary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "FullWidth",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "fullWidth": true,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "fullWidth": false,
+            "disabled": true,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "b4710a6f79f7e32bfbd87845738f58eae608a265b21002cf7ee04cea58e3350d",
+        "cssHash": "64675d2a63ccca70ed94029bbed4a86c75150af780094d06751fdd0772287f42",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "Chip": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=169-1479"
+      },
+      "scope": [
+        {
+          "props": {
+            "selected": false,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "selected": true,
+            "disabled": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "selected": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, Selected, Disabled, FilterBar, FilterBar; appearance:true, pointer:true, keyboard:true, disabled:true; y",
+      "reviewedAt": "2026-12-09T10:06:58.636Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {
+            "selected": false,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Selected",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {
+            "selected": true,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {
+            "selected": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "FilterBar",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {
+            "selected": true,
+            "disabled": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "FilterBar",
+          "file": "src\\components\\Chip\\Chip.stories.tsx",
+          "props": {
+            "selected": false,
+            "disabled": false,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "187e42bbb0ef772d5e181ed051b1dbb30aadd864d847c6db1a1f205dcd6b91e2",
+        "cssHash": "5318343132f1b99832871fd055ed175e7983c8baa06c0a732cb90c92d6074b37",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "Navbar": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=150-2325"
+      },
+      "scope": [
+        {
+          "props": {
+            "mode": "header",
+            "showMiniSearch": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "mode": "header",
+            "showMiniSearch": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "mode": "hero-search",
+            "showMiniSearch": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: WithMiniSearch, CleanHomeHeader, ExpandedHeroSearch; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-09T10:27:11.313Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "WithMiniSearch",
+          "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+          "props": {
+            "mode": "header",
+            "showMiniSearch": true
+          }
+        },
+        {
+          "story": "CleanHomeHeader",
+          "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+          "props": {
+            "mode": "header",
+            "showMiniSearch": false
+          }
+        },
+        {
+          "story": "ExpandedHeroSearch",
+          "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+          "props": {
+            "mode": "hero-search",
+            "showMiniSearch": true
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "7e279b089bd5659dba36c9ee2a82e9a868de87b1df943fabdee846a908c1115a",
+        "cssHash": "1dc70025f3d6c1c104a1b8247e7e3a623ded7c058e6a997abbebd34fb599aaa3",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "StayCard": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=129-1355"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "listing",
+            "favorited": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "listing",
+            "favorited": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "sleep",
+            "favorited": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Listing, Favorited, SleepRoom; appearance:true, pointer:true, keyboard:true; y",
+      "reviewedAt": "2026-12-09T10:07:51.752Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Listing",
+          "file": "src\\components\\StayCard\\StayCard.stories.tsx",
+          "props": {
+            "variant": "listing",
+            "favorited": false
+          }
+        },
+        {
+          "story": "Favorited",
+          "file": "src\\components\\StayCard\\StayCard.stories.tsx",
+          "props": {
+            "variant": "listing",
+            "favorited": true
+          }
+        },
+        {
+          "story": "SleepRoom",
+          "file": "src\\components\\StayCard\\StayCard.stories.tsx",
+          "props": {
+            "variant": "sleep",
+            "favorited": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "a51fc52bfe542660ebcab454968a24295f5822d4d960c067971c37896f4d7e0a",
+        "cssHash": "f2c5ce7b23f26576cd471329e2d0a956690c5be155ddcfe2156ffb342649a8fe",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "ReservationCard": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=129-1355"
+      },
+      "scope": [
+        {
+          "props": {
+            "mode": "booking"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "mode": "confirmation"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: BookingMode, ConfirmationMode; appearance:true; y",
+      "reviewedAt": "2026-12-09T10:08:07.519Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "BookingMode",
+          "file": "src\\components\\ReservationCard\\ReservationCard.stories.tsx",
+          "props": {
+            "mode": "booking"
+          }
+        },
+        {
+          "story": "ConfirmationMode",
+          "file": "src\\components\\ReservationCard\\ReservationCard.stories.tsx",
+          "props": {
+            "mode": "confirmation"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "670267c42b3d1f2014e2dd15080e8e39aa218c812a514e91efb27b92bd55756b",
+        "cssHash": "e10327c9f8118682cee7fc8f8382dc3c5ebe846645875ecb34d82cd827a56089",
+        "dependencyHash": "5bdf58f1bb224defb6311c25e3b2423c21d4ac62fd59562dd83b60b0cebafb97"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "Callout": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=144-1886"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "highlight",
+            "showDiamond": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "variant": "subtle",
+            "showDiamond": false
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: PropertyHighlight, SubtleTransitInfo; appearance:true; y",
+      "reviewedAt": "2026-12-09T10:26:38.502Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "PropertyHighlight",
+          "file": "src\\components\\Callout\\Callout.stories.tsx",
+          "props": {
+            "variant": "highlight",
+            "showDiamond": true
+          }
+        },
+        {
+          "story": "SubtleTransitInfo",
+          "file": "src\\components\\Callout\\Callout.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "showDiamond": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "19a056ca7e7022b52b20f1f5e183a6765421b07352490e676698abbefab4ef97",
+        "cssHash": "2ea873a87e093b13d144f840f1ccc6ca3ced874ae8e6efc446463657ec56c827",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    },
+    "ReviewCard": {
+      "reviewVersion": 2,
+      "reviewer": "Kenny",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=174-1464"
+      },
+      "scope": [
+        {
+          "props": {
+            "mode": "comment"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "mode": "scale"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: GuestComment, RatingScale; appearance:true; y",
+      "reviewedAt": "2026-12-09T10:26:53.940Z",
+      "note": "y",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "GuestComment",
+          "file": "src\\components\\ReviewCard\\ReviewCard.stories.tsx",
+          "props": {
+            "mode": "comment"
+          }
+        },
+        {
+          "story": "RatingScale",
+          "file": "src\\components\\ReviewCard\\ReviewCard.stories.tsx",
+          "props": {
+            "mode": "scale"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d733f6c269d7ff994cb0e29d08819bda7f9d59e16317ffe1da2fd78df976095d",
+        "cssHash": "047c4d04cb6c83c9c89f1c038815fc3e1efde712a454c857cb9b2d5e2d39927a",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "Navbar",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Kenny",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/IGDSZFBo7KCCsweZ0YCB8x/Airbnb-Redesign-A2?node-id=150-2325"
+        },
+        "scope": [
+          {
+            "props": {
+              "mode": "header",
+              "showMiniSearch": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "mode": "header",
+              "showMiniSearch": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "mode": "hero-search",
+              "showMiniSearch": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: WithMiniSearch, CleanHomeHeader, ExpandedHeroSearch; appearance:true, pointer:true, keyboard:true; y",
+        "reviewedAt": "2026-12-09T10:07:24.942Z",
+        "note": "y",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "WithMiniSearch",
+            "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+            "props": {
+              "mode": "header",
+              "showMiniSearch": true
+            }
+          },
+          {
+            "story": "CleanHomeHeader",
+            "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+            "props": {
+              "mode": "header",
+              "showMiniSearch": false
+            }
+          },
+          {
+            "story": "ExpandedHeroSearch",
+            "file": "src\\components\\Navbar\\Navbar.stories.tsx",
+            "props": {
+              "mode": "hero-search",
+              "showMiniSearch": true
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "7e279b089bd5659dba36c9ee2a82e9a868de87b1df943fabdee846a908c1115a",
+          "cssHash": "dd269bc148b730e8f0f3164afc95c876abbf2c84e2ee22865d817082dd3f5e7c",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "344c63cc10b1b8197d357cf449d440a1d50f8bbdd47766041224016026b7b2bd"
+        }
+      }
+    }
+  ]
+}

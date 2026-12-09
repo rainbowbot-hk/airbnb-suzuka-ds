@@ -1,0 +1,126 @@
+/* Airbnb StayCard (Listing & Sleep variants) — semantic & layout tokens only. */
+.ds-stay-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  font-family: var(--font-sans);
+}
+
+.ds-stay-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.95;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-surface-raised);
+}
+
+.ds-stay-card__media--sleep {
+  aspect-ratio: 3 / 2;
+}
+
+.ds-stay-card__link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ds-stay-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--duration-normal) var(--ease-standard);
+}
+
+.ds-stay-card__link:hover .ds-stay-card__img {
+  transform: scale(1.03);
+}
+
+.ds-stay-card__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 3);
+  right: calc(var(--spacing) * 3);
+  width: calc(var(--spacing) * 9);
+  height: calc(var(--spacing) * 9);
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-overlay);
+  color: var(--color-on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.ds-stay-card__heart:hover {
+  transform: scale(1.08);
+}
+
+.ds-stay-card__heart--active {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.ds-stay-card__heart:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-on-primary);
+  outline-offset: calc(var(--spacing) * 0.5);
+}
+
+.ds-stay-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-stay-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-stay-card__title,
+.ds-stay-card__title-link {
+  margin: 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.ds-stay-card__title-link:hover {
+  text-decoration: underline;
+}
+
+.ds-stay-card__title-link:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: calc(var(--spacing) * 0.5);
+  border-radius: var(--radius-sm);
+}
+
+.ds-stay-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.ds-stay-card__sub,
+.ds-stay-card__dates {
+  margin: 0;
+  font-size: var(--text-body-2);
+  line-height: var(--leading-tight);
+  color: var(--color-text-secondary);
+}
+
+.ds-stay-card__price {
+  margin: calc(var(--spacing) * 1) 0 0;
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}

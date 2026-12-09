@@ -1,0 +1,196 @@
+/* Airbnb ReservationCard (Booking & Confirmation modes) — semantic & layout tokens only. */
+.ds-reservation-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 4);
+  padding: calc(var(--spacing) * 6);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-reservation-card__price-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: calc(var(--spacing) * 1.5);
+}
+
+.ds-reservation-card__strike {
+  font-size: var(--text-title);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+}
+
+.ds-reservation-card__nightly {
+  font-size: var(--text-title);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__unit {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-size: var(--text-body-2);
+}
+
+.ds-reservation-card__score {
+  font-weight: var(--font-weight-bold);
+}
+
+.ds-reservation-card__reviews {
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__dates-box {
+  border: var(--border-width-thin) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ds-reservation-card__dates-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: var(--border-width-thin) solid var(--color-border-strong);
+}
+
+.ds-reservation-card__cell,
+.ds-reservation-card__guests {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 3);
+}
+
+.ds-reservation-card__cell--right {
+  border-left: var(--border-width-thin) solid var(--color-border-strong);
+}
+
+.ds-reservation-card__cell-label {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__cell-val {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__cta {
+  width: 100%;
+}
+
+.ds-reservation-card__note {
+  margin: 0;
+  text-align: center;
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__hotel-head {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+  align-items: center;
+}
+
+.ds-reservation-card__thumb {
+  width: calc(var(--spacing) * 28);
+  height: calc(var(--spacing) * 24);
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  background: var(--color-surface-raised);
+  flex-shrink: 0;
+}
+
+.ds-reservation-card__hotel-meta {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1.5);
+  min-width: 0;
+}
+
+.ds-reservation-card__cat {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__hotel-title {
+  margin: 0;
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.ds-reservation-card__protect {
+  margin: 0;
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+}
+
+.ds-reservation-card__air {
+  color: var(--color-primary);
+}
+
+.ds-reservation-card__section-title {
+  margin: 0;
+  font-size: var(--text-title);
+  font-weight: var(--font-weight-bold);
+}
+
+.ds-reservation-card__divider {
+  height: var(--border-width-thin);
+  background: var(--color-border);
+  width: 100%;
+}
+
+.ds-reservation-card__lines {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-reservation-card__line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-body-2);
+}
+
+.ds-reservation-card__line-label {
+  text-decoration: underline;
+  color: var(--color-text);
+}
+
+.ds-reservation-card__line-amount {
+  color: var(--color-text);
+}
+
+.ds-reservation-card__line-amount--discount {
+  color: var(--color-success);
+  font-weight: var(--font-weight-medium);
+}
+
+.ds-reservation-card__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-bold);
+}
